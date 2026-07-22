@@ -3,28 +3,22 @@
 echo "===== SELinux Practical ====="
 
 echo "Current SELinux Mode"
-//include the command for current mode
+getenforce
 
 echo
 echo "SELinux Status"
-//include the command for status
-
+setenforce
 echo
 echo "Changing to Permissive Mode"
-//include the command for changing the permissive mode
-
+getenforce
 echo
 echo "Current Mode"
-//include the command for current mode
-
-echo
+setenforce
 echo "Changing to Enforcing Mode"
-//include the command for enforcing mode
-
+getenforce
 echo
 echo "Current Mode"
-//include the command for current mode
-
+setenforce
 echo
 echo "Configuration File"
 cat /etc/selinux/config
